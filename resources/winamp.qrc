@@ -1,0 +1,35 @@
+<RCC>
+  <qresource prefix="/">
+    <file>winamp-classic/main.png</file>
+    <file>winamp-classic/titlebar.png</file>
+    <file>winamp-classic/cbuttons.png</file>
+    <file>winamp-classic/shufrep.png</file>
+    <file>winamp-classic/pledit.png</file>
+    <file>winamp-classic/nums_ex.png</file>
+    <file>winamp-classic/playpaus.png</file>
+    <file>winamp-classic/posbar.png</file>
+    <file>winamp-classic/volume.png</file>
+    <file>winamp-classic/balance.png</file>
+    <file>winamp-classic/monoster.png</file>
+    <file>winamp-classic/text.png</file>
+    <file>winamp-classic/pledit.txt</file>
+    <file>winamp-classic/viscolor.txt</file>
+    <file>winamp-refugee/main.png</file>
+    <file>winamp-refugee/titlebar.png</file>
+    <file>winamp-refugee/cbuttons.png</file>
+    <file>winamp-refugee/shufrep.png</file>
+    <file>winamp-refugee/pledit.png</file>
+    <file>winamp-refugee/eqmain.png</file>
+    <file>winamp-refugee/eq_ex.png</file>
+    <file>winamp-refugee/nums_ex.png</file>
+    <file>winamp-refugee/playpaus.png</file>
+    <file>winamp-refugee/posbar.png</file>
+    <file>winamp-refugee/volume.png</file>
+    <file>winamp-refugee/balance.png</file>
+    <file>winamp-refugee/monoster.png</file>
+    <file>winamp-refugee/text.png</file>
+    <file>winamp-refugee/cbuttons.png</file>
+    <file>winamp-refugee/pledit.txt</file>
+    <file>winamp-refugee/viscolor.txt</file>
+  </qresource>
+</RCC>

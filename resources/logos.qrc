@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/logos">
+        <file>logos/rri_pro1.png</file>
+        <file>logos/radio_gen_fm.png</file>
+        <file>logos/radio_cakra_ardan.png</file>
+        <file>logos/ardan_radio.png</file>
+        <file>logos/prfm.png</file>
+        <file>logos/klcbs.png</file>
+        <file>logos/radio_kis.png</file>
+        <file>logos/noice_radio.png</file>
+    </qresource>
+</RCC>

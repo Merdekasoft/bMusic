@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=bMusic
+GenericName=Audio Player
+Comment=A lightweight, fast audio player
+Exec=bMusic %U
+Icon=bmusic
+Terminal=false
+DBusActivatable=true
+Categories=AudioVideo;Audio;Player;Qt;
+MimeType=audio/mpeg;audio/mp3;audio/ogg;audio/x-vorbis+ogg;audio/opus;audio/flac;audio/x-flac;audio/wav;audio/x-wav;audio/mp4;audio/aac;audio/x-m4a;audio/x-ms-wma;audio/webm;
+StartupWMClass=bMusic
+X-DBUS-ServiceName=org.mpris.MediaPlayer2.bmusic
